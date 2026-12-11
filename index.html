@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List Auto Prioritas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Daftar Tugasku</h1>
+      <p id="task-counter">0 tugas tersisa</p>
+    </header>
+
+    <form id="todo-form">
+      <input 
+        type="text" 
+        id="todo-input" 
+        placeholder="Tulis nama tugas..." 
+        autocomplete="off"
+        required 
+      />
+      
+      <div class="form-row">
+        <input type="date" id="todo-deadline" required />
+        <button type="submit" id="add-btn">Tambah</button>
+      </div>
+    </form>
+
+    <ul id="todo-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
